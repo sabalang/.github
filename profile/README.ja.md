@@ -6,6 +6,8 @@ Discord Bot専用の小さな言語です。構文は英語、エラーメッセ
 日本語で、権限やメンションまわりは安全側の既定値にしています。
 
 公式サイト: https://sabalang.vercel.app
+- [sabalang-site](https://github.com/sabalang/sabalang-site) — 公式サイトとプレイグラウンド
+- [vscode-sabalang](https://github.com/sabalang/vscode-sabalang) — VS Code拡張
 
 ## リポジトリ
 
