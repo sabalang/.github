@@ -7,13 +7,15 @@ Japanese error messages, and safe defaults around permissions and
 mentions.
 
 Official site: https://sabalang.vercel.app
-- [sabalang-site](https://github.com/sabalang/sabalang-site) — Official site and playground
-- [vscode-sabalang](https://github.com/sabalang/vscode-sabalang) — VS Code extension
 
 ## Repositories
 
 - [sabalang](https://github.com/sabalang/sabalang) — The language,
   runtime, examples, and documentation (`.saba` files, `saba` command)
+- [sabalang-site](https://github.com/sabalang/sabalang-site) —
+  Official site and playground
+- [vscode-sabalang](https://github.com/sabalang/vscode-sabalang) —
+  VS Code extension
 
 ## Notes
 
