@@ -1,0 +1,9 @@
+# 📌 イシューテンプレート設定
+blank_issues_enabled: false
+contact_links:
+  - name: 💬 Support / サポート
+    url: https://github.com/sabalang/.github/blob/main/SUPPORT.md
+    about: Questions and help / 質問・相談はこちら
+  - name: 🔐 Security / セキュリティ
+    url: https://github.com/sabalang/.github/blob/main/SECURITY.md
+    about: Report vulnerabilities privately / 脆弱性は非公開で報告
