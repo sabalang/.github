@@ -7,6 +7,17 @@ Discord Bot専用の小さな言語です。構文は英語、エラーメッセ
 
 公式サイト: https://sabalang.vercel.app
 
+## 導入
+
+```bash
+pipx install "sabalang[discord]"
+saba --version
+```
+
+VS Code拡張はまだマーケットプレイスへ公開していないため、
+[vscode-sabalangのRelease](https://github.com/sabalang/vscode-sabalang/releases)
+に添付したVSIXから導入してください。
+
 ## リポジトリ
 
 - [sabalang](https://github.com/sabalang/sabalang) — 言語本体、
