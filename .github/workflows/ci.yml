@@ -1,0 +1,53 @@
+# 📌 組織共通ファイルのリンクと必須ファイルを確認する
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      # 💡 相対リンク切れと必須ファイルの欠けを止める
+      - name: Check community files and relative links
+        run: |
+          python3 - <<'PY'
+          import os, re, sys
+          required = [
+              "README.md", "LICENSE", "CODE_OF_CONDUCT.md",
+              "CONTRIBUTING.md", "CONTRIBUTING.ja.md", "SECURITY.md",
+              "SUPPORT.md", "profile/README.md", "profile/README.ja.md",
+              ".github/ISSUE_TEMPLATE/bug_report.md",
+              ".github/ISSUE_TEMPLATE/feature_request.md",
+              ".github/ISSUE_TEMPLATE/config.yml",
+              ".github/pull_request_template.md",
+          ]
+          problems = [f"missing: {p}" for p in required if not os.path.isfile(p)]
+          for root, dirs, files in os.walk("."):
+              dirs[:] = [d for d in dirs if d != ".git"]
+              for name in files:
+                  if not name.endswith(".md"):
+                      continue
+                  path = os.path.join(root, name)
+                  text = open(path, encoding="utf-8").read()
+                  for target in re.findall(r"\]\(([^)]+)\)", text):
+                      url = target.split("#")[0].strip("<>")
+                      if url and not re.match(r"^[a-z]+:|//", url):
+                          if not os.path.exists(os.path.normpath(os.path.join(root, url))):
+                              problems.append(f"broken link: {path} -> {url}")
+          if problems:
+              print("\n".join(problems)); sys.exit(1)
+          print("community files and relative links ok")
+          PY

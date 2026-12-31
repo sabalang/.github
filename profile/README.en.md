@@ -8,6 +8,15 @@ mentions.
 
 Official site: https://sabalang.vercel.app
 
+## Install
+
+```bash
+pipx install "sabalang[discord]"
+saba --version
+```
+
+The VS Code extension is not on the Marketplace yet; install it from the VSIX attached to the [vscode-sabalang releases](https://github.com/sabalang/vscode-sabalang/releases).
+
 ## Repositories
 
 - [sabalang](https://github.com/sabalang/sabalang) — The language,
