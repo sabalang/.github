@@ -14,6 +14,6 @@ precedence.
 
 - [Profile (日本語)](profile/README.md)
 - [Profile (English)](profile/README.en.md)
-- [Contributing](CONTRIBUTING.md) / [コントリビューション](CONTRIBUTING.ja.md)
-- [Security](SECURITY.md) / [Support](SUPPORT.md) /
-  [Code of Conduct](CODE_OF_CONDUCT.md)
+- [Contributing](CONTRIBUTING.en.md) / [コントリビューション](CONTRIBUTING.md)
+- [Security](SECURITY.en.md) / [Support](SUPPORT.en.md) /
+  [Code of Conduct](CODE_OF_CONDUCT.en.md)

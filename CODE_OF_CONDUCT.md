@@ -1,28 +1,23 @@
-# 🌈 Code of Conduct
+# 🌈 行動規範
 
-## 📌 Our pledge
+[English](CODE_OF_CONDUCT.en.md) | [日本語](CODE_OF_CONDUCT.md)
 
-We want SabaLang to be a friendly place to build Discord bots.
-Everyone taking part in the sabalang organization's repositories
-(issues, pull requests, discussions) is expected to be
-respectful and constructive.
+## 📌 私たちの誓い
 
-## ✅ Expected behavior
+SabaLangを、Discord Botを作りやすい親しみやすい場所にしたいと考えています。sabalang組織のリポジトリ（イシュー、プルリクエスト、ディスカッション）に参加するすべての人は、敬意を持ち、建設的に振る舞うことが求められます。
 
-- Be kind and patient, especially with beginners.
-- Critique code and ideas, not people.
-- Accept feedback gracefully and explain your reasoning.
+## ✅ 期待される行動
 
-## 🚫 Unacceptable behavior
+- 親切で辛抱強くあること。特に初心者に対して。
+- 人ではなく、コードや考えを批評すること。
+- フィードバックを素直に受け取り、自分の理由を説明すること。
 
-- Harassment, insults, or discriminatory language.
-- Publishing others' private information, including bot tokens.
-- Spam or deliberate disruption.
+## 🚫 受け入れられない行動
 
-## 📬 Reporting
+- ハラスメント、侮辱、差別的な言葉。
+- Botトークンを含む、他者の私的情報の公開。
+- スパムや意図的な妨害。
 
-Report problems through a GitHub issue in the repository
-concerned, or privately via the repository's **Security** tab →
-**Report a vulnerability** if the matter is sensitive.
-Maintainers may edit, hide, or remove content and may restrict
-participation for repeated violations.
+## 📬 報告
+
+問題は、関係するリポジトリのGitHubイシューで報告してください。機微な事項の場合は、リポジトリの **Security** タブ → **Report a vulnerability** から非公開で報告してください。メンテナーはコンテンツを編集、非表示、削除する場合があり、違反を繰り返した場合は参加を制限する場合があります。

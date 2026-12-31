@@ -1,28 +1,17 @@
-# 🔐 Security Policy
+# 🔐 セキュリティポリシー
 
-## 📌 Reporting a vulnerability
+[English](SECURITY.en.md) | [日本語](SECURITY.md)
 
-Please do not open a public issue for security problems. Use
-GitHub's private vulnerability reporting instead:
-**Security** tab of the affected repository →
-**Report a vulnerability**.
+## 📌 脆弱性の報告
 
-If that is not available, open an issue that only says you have a
-security report and asks for a private contact route, without
-including the details. Never include a real bot token in any
-report.
+セキュリティの問題については、公開イシューを開かないでください。代わりにGitHubの非公開脆弱性報告を使ってください。対象リポジトリの **Security** タブ → **Report a vulnerability** です。
 
-## 🛡️ Scope
+それが使えない場合は、詳細を含めず、セキュリティ報告があることと非公開の連絡方法を尋ねるだけのイシューを開いてください。本物のBotトークンを報告に含めることは決してしないでください。
 
-SabaLang runs Discord bots with safe defaults: tokens are read
-only from environment variables, mentions stay off unless
-explicitly allowed, and dangerous operations require permission
-declarations in the source. Reports about bypassing those
-guards, leaking tokens or secrets through logs or error
-messages, or crashing the runtime with crafted input are in
-scope.
+## 🛡️ 対象範囲
 
-## ⏱️ Response
+SabaLangは、安全な既定値でDiscord Botを実行します。トークンは環境変数からだけ読み取り、メンションは明示的に許可しない限り無効で、危険な操作にはソース内の権限宣言が必要です。それらのガードの迂回、ログやエラーメッセージを通じたトークン・秘密の漏洩、細工した入力による実行系のクラッシュに関する報告が対象です。
 
-This is a small personal project, so responses may take a while.
-Fixes land in the next patch release where practical.
+## ⏱️ 対応
+
+小さな個人プロジェクトのため、対応には時間がかかる場合があります。修正は、可能な範囲で次回のパッチリリースに入ります。
