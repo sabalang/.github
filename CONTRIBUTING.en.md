@@ -1,5 +1,7 @@
 # 🤝 Contributing
 
+![SabaLang illustration: mackerel with a speech bubble, audio waveform, and shield](assets/sabalang-docs.jpg)
+
 [English](CONTRIBUTING.en.md) | [日本語](CONTRIBUTING.md)
 
 Thanks for your interest in SabaLang. This file is the shared

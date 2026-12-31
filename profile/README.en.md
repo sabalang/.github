@@ -2,6 +2,8 @@
 
 # 🐟 SabaLang
 
+![SabaLang illustration: mackerel with a speech bubble, audio waveform, and shield](../assets/sabalang-docs.jpg)
+
 [日本語](README.md) | [English](README.en.md)
 
 A small language dedicated to writing Discord bots — English syntax,

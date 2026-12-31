@@ -2,6 +2,8 @@
 
 # 🐟 SabaLang
 
+![SabaLang の流れ図：書く、確かめる、変換する、動かす](../assets/sabalang-flow.jpg)
+
 [日本語](README.md) | [English](README.en.md)
 
 Discord Bot専用の小さな言語です。構文は英語、エラーメッセージは

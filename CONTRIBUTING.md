@@ -1,5 +1,7 @@
 # 🤝 コントリビューション
 
+![SabaLang 説明画像：鯖と吹き出し・音声波形・盾](assets/sabalang-docs.jpg)
+
 [English](CONTRIBUTING.en.md) | [日本語](CONTRIBUTING.md)
 
 SabaLang への関心をありがとうございます。このファイルは

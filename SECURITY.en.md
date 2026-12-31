@@ -1,5 +1,7 @@
 # 🔐 Security Policy
 
+![SabaLang illustration: mackerel with a speech bubble, audio waveform, and shield](assets/sabalang-docs.jpg)
+
 [English](SECURITY.en.md) | [日本語](SECURITY.md)
 
 ## 📌 Reporting a vulnerability
