@@ -5,6 +5,11 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
 
 permissions:
   contents: read
@@ -19,16 +24,18 @@ jobs:
           persist-credentials: false
       - uses: actions/setup-python@v7
         with:
-          python-version: "3.12"
+          python-version: "3.13"
       # 💡 相対リンク切れと必須ファイルの欠けを止める
       - name: Check community files and relative links
         run: |
           python3 - <<'PY'
           import os, re, sys
           required = [
-              "README.md", "LICENSE", "CODE_OF_CONDUCT.md",
-              "CONTRIBUTING.md", "CONTRIBUTING.ja.md", "SECURITY.md",
-              "SUPPORT.md", "profile/README.md", "profile/README.ja.md",
+              "README.md", "README.en.md", "CHANGELOG.md", "LICENSE",
+              "CODE_OF_CONDUCT.md", "CODE_OF_CONDUCT.en.md",
+              "CONTRIBUTING.md", "CONTRIBUTING.en.md", "SECURITY.md",
+              "SECURITY.en.md", "SUPPORT.en.md", "docs/release-draft.md",
+              "SUPPORT.md", "profile/README.md", "profile/README.en.md",
               ".github/ISSUE_TEMPLATE/bug_report.md",
               ".github/ISSUE_TEMPLATE/feature_request.md",
               ".github/ISSUE_TEMPLATE/config.yml",

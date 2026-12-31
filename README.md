@@ -1,5 +1,7 @@
 # 🐟 sabalang/.github
 
+
+[日本語](README.md) | [English](README.en.md)
 Discord Bot専用の小さな言語SabaLangの組織プロフィールと
 共通コミュニティファイルです。このリポジトリのファイル
 （CONTRIBUTING、SECURITY、SUPPORT、CODE_OF_CONDUCT、
@@ -17,3 +19,9 @@ precedence.
 - [Contributing](CONTRIBUTING.en.md) / [コントリビューション](CONTRIBUTING.md)
 - [Security](SECURITY.en.md) / [Support](SUPPORT.en.md) /
   [Code of Conduct](CODE_OF_CONDUCT.en.md)
+
+## 📚 ドキュメント
+
+- [コントリビューション](CONTRIBUTING.md) / [セキュリティ](SECURITY.md)
+- [更新履歴](CHANGELOG.md)
+- [リリース準備の下書き](docs/release-draft.md)
