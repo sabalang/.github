@@ -1,25 +1,36 @@
+![SabaLang バナー：紺色の波を泳ぐ鯖とチャット吹き出し](../assets/sabalang-banner.jpg)
+
 # 🐟 SabaLang
 
-[English](README.md) | [日本語](README.ja.md)
+![SabaLang の流れ図：書く、確かめる、変換する、動かす](../assets/sabalang-flow.jpg)
 
-A small language dedicated to writing Discord bots — English syntax,
-Japanese error messages, and safe defaults around permissions and
-mentions.
+[日本語](README.md) | [English](README.en.md)
 
-Official site: https://sabalang.vercel.app
+Discord Bot専用の小さな言語です。構文は英語、エラーメッセージは
+日本語で、権限やメンションまわりは安全側の既定値にしています。
 
-## Repositories
+公式サイト: https://sabalang.vercel.app
 
-- [sabalang](https://github.com/sabalang/sabalang) — The language,
-  runtime, examples, and documentation (`.saba` files, `saba` command)
+## 導入
+
+```bash
+pipx install "sabalang[discord]"
+saba --version
+```
+
+VS Code拡張はまだマーケットプレイスへ公開していないため、[vscode-sabalangのRelease](https://github.com/sabalang/vscode-sabalang/releases)に添付したVSIXから導入してください。
+
+## リポジトリ
+
+- [sabalang](https://github.com/sabalang/sabalang) — 言語本体、
+  ランタイム、サンプル、ドキュメント（拡張子 `.saba`、コマンド `saba`）
 - [sabalang-site](https://github.com/sabalang/sabalang-site) —
-  Official site and playground
+  公式サイトとプレイグラウンド
 - [vscode-sabalang](https://github.com/sabalang/vscode-sabalang) —
-  VS Code extension
+  VS Code拡張
 
-## Notes
+## 注意
 
-SabaLang is a personal project. It is not affiliated with Discord Inc.
-Bot tokens are read only from environment variables, mentions stay off
-unless explicitly allowed, and dangerous operations require permission
-declarations in the source.
+SabaLangは個人プロジェクトで、Discord Inc. とは関係ありません。
+トークンは環境変数からのみ読み取り、メンションは明示的に許可する
+まで無効で、危険な操作にはソース側の権限宣言が必要です。

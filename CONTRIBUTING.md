@@ -1,31 +1,33 @@
-# 🤝 Contributing
+# 🤝 コントリビューション
 
-[English](CONTRIBUTING.md) | [日本語](CONTRIBUTING.ja.md)
+![SabaLang 説明画像：鯖と吹き出し・音声波形・盾](assets/sabalang-docs.jpg)
 
-Thanks for your interest in SabaLang. This file is the shared
-default for the sabalang organization; a repository with its own
-CONTRIBUTING file takes precedence.
+[English](CONTRIBUTING.en.md) | [日本語](CONTRIBUTING.md)
 
-## 🐛 Reporting bugs and ideas
+SabaLang への関心をありがとうございます。このファイルは
+sabalang 組織の共通の既定で、リポジトリ側に CONTRIBUTING が
+ある場合はそちらが優先されます。
 
-- Open an issue in the repository where the problem happens
-  (core: `sabalang/sabalang`, site: `sabalang/sabalang-site`,
-  VS Code extension: `sabalang/vscode-sabalang`).
-- Include the version (`saba --version`), your OS, the smallest
-  `.saba` file that reproduces it, and the full error message.
-  Never paste a real bot token; replace it with a dummy value.
-- Security issues: see [SECURITY.md](SECURITY.md).
+## 🐛 不具合・提案の報告
 
-## 🛠️ Making changes
+- 問題が起きたリポジトリ（本体 `sabalang/sabalang`、サイト
+  `sabalang/sabalang-site`、VS Code 拡張
+  `sabalang/vscode-sabalang`）へイシューを立ててください。
+- 版（`saba --version`）、OS、再現する最小の `.saba` ファイル、
+  エラーメッセージ全文を添えてください。実際のBotトークンは
+  貼らず、ダミー値へ置き換えてください。
+- セキュリティの問題は [SECURITY.md](SECURITY.md) を見てください。
 
-1. Fork or branch from `main`.
-2. Keep changes small and focused; add tests for behavior changes.
-3. Run the repository's checks locally (see its README) and make
-   sure CI passes.
-4. Open a pull request describing what changed and why.
+## 🛠️ 変更のしかた
 
-SabaLang syntax is English, but error messages and user-facing
-text are in Japanese; please keep that style. Code comments use
-one-line emoji headings in Japanese. Safety defaults (mentions
-off, permission declarations for dangerous operations) are part
-of the design; please do not loosen them without discussion.
+1. `main` から作業ブランチを切ります。
+2. 変更は小さく絞り、挙動が変わる場合はテストを足します。
+3. リポジトリの README にある確認手順をローカルで回し、
+   CI が通ることを確かめます。
+4. 何をなぜ変えたかを書いて PR を出します。
+
+構文は英語、エラーメッセージとユーザー向け文言は日本語です。
+その形にそろえてください。コード内コメントは絵文字付き1行
+形式で、本文は日本語です。安全側の既定値（メンション無効、
+危険な操作への権限宣言）は設計の一部なので、相談なしに
+緩めないでください。
