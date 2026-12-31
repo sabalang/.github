@@ -1,25 +1,23 @@
 # 🐟 SabaLang
 
-[English](README.md) | [日本語](README.ja.md)
+[日本語](README.md) | [English](README.en.md)
 
-A small language dedicated to writing Discord bots — English syntax,
-Japanese error messages, and safe defaults around permissions and
-mentions.
+Discord Bot専用の小さな言語です。構文は英語、エラーメッセージは
+日本語で、権限やメンションまわりは安全側の既定値にしています。
 
-Official site: https://sabalang.vercel.app
+公式サイト: https://sabalang.vercel.app
 
-## Repositories
+## リポジトリ
 
-- [sabalang](https://github.com/sabalang/sabalang) — The language,
-  runtime, examples, and documentation (`.saba` files, `saba` command)
+- [sabalang](https://github.com/sabalang/sabalang) — 言語本体、
+  ランタイム、サンプル、ドキュメント（拡張子 `.saba`、コマンド `saba`）
 - [sabalang-site](https://github.com/sabalang/sabalang-site) —
-  Official site and playground
+  公式サイトとプレイグラウンド
 - [vscode-sabalang](https://github.com/sabalang/vscode-sabalang) —
-  VS Code extension
+  VS Code拡張
 
-## Notes
+## 注意
 
-SabaLang is a personal project. It is not affiliated with Discord Inc.
-Bot tokens are read only from environment variables, mentions stay off
-unless explicitly allowed, and dangerous operations require permission
-declarations in the source.
+SabaLangは個人プロジェクトで、Discord Inc. とは関係ありません。
+トークンは環境変数からのみ読み取り、メンションは明示的に許可する
+まで無効で、危険な操作にはソース側の権限宣言が必要です。
