@@ -10,9 +10,10 @@ Tracks notable changes to the `sabalang` organization profile and shared communi
 
 | Area | Summary |
 | --- | --- |
-| Profile | Redesigned `profile/README(.en).md` with tables, aligned with published `v0.38.0` (Go / Rust standalone binaries, PyPI, `SHA256SUMS`) and VS Code extension `v0.3.2` (published on Marketplace as `i-mabu.sabalang`) |
+| Profile | Redesigned `profile/README(.en).md` with tables, aligned with published `v0.39.2` (one-line installers, `saba self-update`, Go / Rust standalone binaries, PyPI, `SHA256SUMS`, attached package-manager templates with external tap/bucket unpublished) and VS Code extension `v0.3.4` (published on Marketplace as `i-mabu.sabalang`) |
 | Community docs | Converted `README(.en).md`, `CONTRIBUTING(.en).md`, `SECURITY(.en).md`, `SUPPORT(.en).md`, `CODE_OF_CONDUCT(.en).md`, and `docs/release-draft(.en).md` to tables; removed duplicated English paragraph in `README.md`, duplicate link in `SUPPORT.en.md`, and mixed Japanese text in `docs/release-draft.en.md` |
-| Security | Documented per-repository Private Vulnerability Reporting status in `SECURITY(.en).md` (enabled on `sabalang/sabalang` only) |
+| Security | Documented per-repository Private Vulnerability Reporting status in `SECURITY(.en).md` (enabled on `sabalang/sabalang` only) and synced supported versions to `v0.39.2` / `v0.3.4` |
+| Release draft | Synced cited published versions in `docs/release-draft(.en).md` to `v0.39.2` / `v0.3.4` |
 | Config & CI | Refined `.editorconfig` and issue/PR templates; expanded CI with missing required files, UTF-8/LF/final-newline checks, code-aware relative link checks, issue frontmatter validation, and YAML syntax validation |
 
 ## 2026-12-31
