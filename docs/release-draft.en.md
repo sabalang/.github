@@ -29,7 +29,7 @@ Draft preparation for the next update to the `sabalang` organization profile and
 
 ### General
 
-- Enhance: Table-based layout, alignment with published releases (`v0.39.2` / `v0.3.4`), one-line installer / `saba self-update` guidance, and stronger CI checks.
+- Enhance: Table-based layout, alignment with published releases (`v0.39.4` / `v0.3.4`), one-line installer / `saba self-update` guidance, and stronger CI checks.
 
 ### Verification
 

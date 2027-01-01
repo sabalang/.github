@@ -29,7 +29,7 @@
 
 ### General
 
-- Enhance: 表形式への整理、公開済みリリース（`v0.39.2` / `v0.3.4`）との整合、1行インストーラー／`saba self-update` 案内、CI 検査強化を含みます。
+- Enhance: 表形式への整理、公開済みリリース（`v0.39.4` / `v0.3.4`）との整合、1行インストーラー／`saba self-update` 案内、CI 検査強化を含みます。
 
 ### Verification
 

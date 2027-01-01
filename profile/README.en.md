@@ -14,7 +14,7 @@ A small language dedicated to writing Discord bots — English syntax, Japanese 
 | --- | --- |
 | Purpose | Discord bot DSL (`.saba` files, `saba` command) |
 | Design | English syntax, Japanese error messages with line numbers and typo suggestions |
-| Latest core release | [`v0.39.2`](https://github.com/sabalang/sabalang/releases/tag/v0.39.2) (published 2027-01-01, beta) |
+| Latest core release | [`v0.39.4`](https://github.com/sabalang/sabalang/releases/tag/v0.39.4) (published 2027-01-01, beta) |
 | Latest VS Code extension | [`v0.3.4`](https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.4) (Marketplace: `i-mabu.sabalang`) |
 | Official site | https://sabalang.vercel.app |
 | Playground | https://sabalang.vercel.app/playground |
@@ -22,14 +22,14 @@ A small language dedicated to writing Discord bots — English syntax, Japanese 
 
 ## 📦 Install (Published Releases)
 
-The latest published release [`v0.39.2`](https://github.com/sabalang/sabalang/releases/tag/v0.39.2) distributes one-line installers, standalone binaries (Go and Rust), and the PyPI package, along with `SHA256SUMS` and package-manager definition templates (`saba.rb`, `saba-rust.rb`, `saba.json`, `saba-rust.json`). External Homebrew Tap and Scoop Bucket repositories are not published yet.
+The latest published release [`v0.39.4`](https://github.com/sabalang/sabalang/releases/tag/v0.39.4) distributes one-line installers, standalone binaries (Go and Rust), and the PyPI package, along with `SHA256SUMS` and package-manager definition templates (`saba.rb`, `saba-rust.rb`, `saba.json`, `saba-rust.json`). External Homebrew Tap and Scoop Bucket repositories are not published yet.
 
 | Distribution | Platforms | Python | Source / Command | Notes |
 | --- | --- | --- | --- | --- |
 | One-line installer (Go / Rust) | macOS (arm64), Linux (amd64 / arm64), Windows (amd64) | Not required | `install.sh` / `install.ps1` below | Verifies `SHA256SUMS` and configures PATH; update with `saba self-update` |
-| Go standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `saba-<os>-<arch>` from [GitHub Releases](https://github.com/sabalang/sabalang/releases/tag/v0.39.2) | Single binary for checking, compiling, and running |
-| Rust standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `saba-rust-<os>-<arch>` from [GitHub Releases](https://github.com/sabalang/sabalang/releases/tag/v0.39.2) | Media features, Windows SQLite writes, DAVE/video core* |
-| PyPI (Python runtime) | Python 3.11+ | Required | `pipx install "sabalang[discord]"` | `sabalang` `0.39.2` (wheel and sdist available) |
+| Go standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `saba-<os>-<arch>` from [GitHub Releases](https://github.com/sabalang/sabalang/releases/tag/v0.39.4) | Single binary for checking, compiling, and running |
+| Rust standalone binary | Linux (amd64 / arm64), macOS (arm64), Windows (amd64) | Not required | `saba-rust-<os>-<arch>` from [GitHub Releases](https://github.com/sabalang/sabalang/releases/tag/v0.39.4) | Media features, Windows SQLite writes, DAVE/video core* |
+| PyPI (Python runtime) | Python 3.11+ | Required | `pipx install "sabalang[discord]"` | `sabalang` `0.39.4` (wheel and sdist available) |
 
 \* DAVE and video operations in the Rust standalone binary are verified with mocks; live Discord testing has not been performed yet.
 
@@ -65,7 +65,7 @@ $env:SABA_RUNTIME = "rust"; irm https://raw.githubusercontent.com/sabalang/sabal
 
 | Repository | Role | Latest Published / Live URL |
 | --- | --- | --- |
-| [`sabalang/sabalang`](https://github.com/sabalang/sabalang) | Core language, Go / Rust / Python runtimes, 25 examples, docs | [`v0.39.2`](https://github.com/sabalang/sabalang/releases/tag/v0.39.2) / [PyPI](https://pypi.org/project/sabalang/) |
+| [`sabalang/sabalang`](https://github.com/sabalang/sabalang) | Core language, Go / Rust / Python runtimes, 25 examples, docs | [`v0.39.4`](https://github.com/sabalang/sabalang/releases/tag/v0.39.4) / [PyPI](https://pypi.org/project/sabalang/) |
 | [`sabalang/vscode-sabalang`](https://github.com/sabalang/vscode-sabalang) | VS Code extension (highlighting, snippets, LSP client, check command) | [`v0.3.4`](https://github.com/sabalang/vscode-sabalang/releases/tag/v0.3.4) / [Marketplace](https://marketplace.visualstudio.com/items?itemName=i-mabu.sabalang) |
 | [`sabalang/sabalang-site`](https://github.com/sabalang/sabalang-site) | Official site and browser playground (static HTML / CSS / JS) | https://sabalang.vercel.app |
 | [`sabalang/.github`](https://github.com/sabalang/.github) | Organization profile and shared community defaults | `main` (organization defaults) |
