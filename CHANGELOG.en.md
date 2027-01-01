@@ -2,12 +2,29 @@
 
 [日本語](CHANGELOG.md) | [English](CHANGELOG.en.md)
 
-The Japanese [CHANGELOG.md](CHANGELOG.md) is canonical for the
-sabalang organization profile and shared community files.
+Tracks notable changes to the `sabalang` organization profile and shared community files (date-based, Keep a Changelog format). The Japanese [CHANGELOG.md](CHANGELOG.md) is canonical.
 
 ## [Unreleased]
 
-- Added explanatory illustrations and flow diagrams to the docs, CONTRIBUTING, SECURITY, and related pages.
-- Japanese-canonical community files with English `.en.md` versions,
-  community-file/link CI, Dependabot, install steps in the profile,
-  and a release-preparation draft.
+### Changed & Fixed
+
+| Area | Summary |
+| --- | --- |
+| Profile | Redesigned `profile/README(.en).md` with tables, aligned with published `v0.38.0` (Go / Rust standalone binaries, PyPI, `SHA256SUMS`) and VS Code extension `v0.3.2` (published on Marketplace as `i-mabu.sabalang`) |
+| Community docs | Converted `README(.en).md`, `CONTRIBUTING(.en).md`, `SECURITY(.en).md`, `SUPPORT(.en).md`, `CODE_OF_CONDUCT(.en).md`, and `docs/release-draft(.en).md` to tables; removed duplicated English paragraph in `README.md`, duplicate link in `SUPPORT.en.md`, and mixed Japanese text in `docs/release-draft.en.md` |
+| Security | Documented per-repository Private Vulnerability Reporting status in `SECURITY(.en).md` (enabled on `sabalang/sabalang` only) |
+| Config & CI | Refined `.editorconfig` and issue/PR templates; expanded CI with missing required files, UTF-8/LF/final-newline checks, code-aware relative link checks, issue frontmatter validation, and YAML syntax validation |
+
+## 2026-12-31
+
+### Added
+
+- Community-file and relative-link CI, plus weekly grouped Dependabot updates (limit 3)
+- Installation instructions in the organization profile
+- Release preparation draft (`docs/release-draft.md`)
+- Banner image, explanatory illustrations, and flow diagrams across README and docs
+
+### Changed
+
+- Standardized README, profile, CONTRIBUTING, SECURITY, SUPPORT, and CODE_OF_CONDUCT on Japanese canonical files with `.en.md` counterparts
+- Updated CI to Python 3.13 with `workflow_dispatch` and concurrency cancellation

@@ -1,19 +1,15 @@
-# 📌 組織共通ファイルのリンクと必須ファイルを確認する
+# 📌 組織共通ファイルの必須構成・文字コード/改行・相対リンクを確認する
 name: CI
-
 on:
   push:
     branches: [main]
   pull_request:
   workflow_dispatch:
-
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
-
 permissions:
   contents: read
-
 jobs:
   check:
     runs-on: ubuntu-latest
@@ -25,36 +21,122 @@ jobs:
       - uses: actions/setup-python@v7
         with:
           python-version: "3.13"
-      # 💡 相対リンク切れと必須ファイルの欠けを止める
-      - name: Check community files and relative links
+      # 💡 必須ファイル・文字コード/改行・相対リンク・Issueテンプレートを検査する
+      - name: Check community files, formatting, and relative links
         run: |
           python3 - <<'PY'
           import os, re, sys
+
+          asset_prefix = "sabalang"
           required = [
-              "README.md", "README.en.md", "CHANGELOG.md", "LICENSE",
-              "CODE_OF_CONDUCT.md", "CODE_OF_CONDUCT.en.md",
-              "CONTRIBUTING.md", "CONTRIBUTING.en.md", "SECURITY.md",
-              "SECURITY.en.md", "SUPPORT.en.md", "docs/release-draft.md",
-              "SUPPORT.md", "profile/README.md", "profile/README.en.md",
+              "README.md",
+              "README.en.md",
+              "CHANGELOG.md",
+              "CHANGELOG.en.md",
+              "CODE_OF_CONDUCT.md",
+              "CODE_OF_CONDUCT.en.md",
+              "CONTRIBUTING.md",
+              "CONTRIBUTING.en.md",
+              "SECURITY.md",
+              "SECURITY.en.md",
+              "SUPPORT.md",
+              "SUPPORT.en.md",
+              "LICENSE",
+              ".editorconfig",
+              "docs/release-draft.md",
+              "docs/release-draft.en.md",
+              "profile/README.md",
+              "profile/README.en.md",
+              f"assets/sabalang-banner.jpg",
+              f"assets/sabalang-docs.jpg",
+              f"assets/sabalang-flow.jpg",
               ".github/ISSUE_TEMPLATE/bug_report.md",
               ".github/ISSUE_TEMPLATE/feature_request.md",
               ".github/ISSUE_TEMPLATE/config.yml",
               ".github/pull_request_template.md",
+              ".github/dependabot.yml",
+              ".github/workflows/ci.yml",
           ]
           problems = [f"missing: {p}" for p in required if not os.path.isfile(p)]
+
+          def strip_code(text):
+              lines = []
+              in_fence = False
+              fence_marker = ""
+              for line in text.splitlines():
+                  m = re.match(r"^\s*(`{3,}|~{3,})", line)
+                  if m:
+                      marker = m.group(1)[0]
+                      if not in_fence:
+                          in_fence = True
+                          fence_marker = marker
+                      elif marker == fence_marker:
+                          in_fence = False
+                          fence_marker = ""
+                      continue
+                  if not in_fence:
+                      # 💡 インラインコード内の括弧表記はリンク検査から外す
+                      lines.append(re.sub(r"`[^`]*`", "", line))
+              return "\n".join(lines)
+
           for root, dirs, files in os.walk("."):
               dirs[:] = [d for d in dirs if d != ".git"]
               for name in files:
-                  if not name.endswith(".md"):
-                      continue
                   path = os.path.join(root, name)
-                  text = open(path, encoding="utf-8").read()
-                  for target in re.findall(r"\]\(([^)]+)\)", text):
-                      url = target.split("#")[0].strip("<>")
-                      if url and not re.match(r"^[a-z]+:|//", url):
-                          if not os.path.exists(os.path.normpath(os.path.join(root, url))):
-                              problems.append(f"broken link: {path} -> {url}")
+                  rel = os.path.relpath(path, ".")
+                  if not (name.endswith((".md", ".yml", ".yaml")) or name == ".editorconfig"):
+                      continue
+                  raw = open(path, "rb").read()
+                  try:
+                      text = raw.decode("utf-8")
+                  except UnicodeDecodeError as exc:
+                      problems.append(f"invalid utf-8: {rel} ({exc})")
+                      continue
+                  if b"\r\n" in raw or b"\r" in raw:
+                      problems.append(f"non-lf line ending: {rel}")
+                  if text and not text.endswith("\n"):
+                      problems.append(f"missing final newline: {rel}")
+                  if name.endswith(".md"):
+                      cleaned = strip_code(text)
+                      for target in re.findall(r"\]\(([^)]+)\)", cleaned):
+                          url = target.split("#")[0].strip().strip("<>")
+                          if url and not re.match(r"^[a-zA-Z][a-zA-Z0-9+.-]*:|//", url):
+                              resolved = os.path.normpath(os.path.join(root, url))
+                              if not os.path.exists(resolved):
+                                  problems.append(f"broken link: {rel} -> {url}")
+
+          # 💡 Issueテンプレートのフロントマター必須項目を確認する
+          for tpl in (
+              ".github/ISSUE_TEMPLATE/bug_report.md",
+              ".github/ISSUE_TEMPLATE/feature_request.md",
+          ):
+              if not os.path.isfile(tpl):
+                  continue
+              body = open(tpl, encoding="utf-8").read()
+              m = re.match(r"^---\n(.*?)\n---\n", body, re.S)
+              if not m:
+                  problems.append(f"missing frontmatter: {tpl}")
+                  continue
+              fm = m.group(1)
+              for key in ("name:", "about:", "labels:"):
+                  if not re.search(rf"^{re.escape(key)}\s*\S", fm, re.M):
+                      problems.append(f"missing frontmatter field {key} in {tpl}")
+
           if problems:
-              print("\n".join(problems)); sys.exit(1)
-          print("community files and relative links ok")
+              print("\n".join(problems))
+              sys.exit(1)
+          print("community files, formatting, templates, and relative links ok")
           PY
+      # 💡 YAML構文を標準Rubyで検証する
+      - name: Validate YAML files
+        run: |
+          ruby -ryaml -e '
+            %w[
+              .github/ISSUE_TEMPLATE/config.yml
+              .github/dependabot.yml
+              .github/workflows/ci.yml
+            ].each do |path|
+              YAML.safe_load(File.read(path), aliases: true)
+              puts "yaml ok: #{path}"
+            end
+          '

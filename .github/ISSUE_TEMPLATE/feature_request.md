@@ -11,5 +11,5 @@ labels: enhancement
 ## 🐟 Example / 例
 
 ```saba
-# how it might look / こんな書き方を想定
+# 💡 こんな書き方を想定 / how it might look
 ```

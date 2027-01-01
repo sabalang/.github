@@ -9,13 +9,16 @@ labels: bug
 ## 🔁 Steps to reproduce / 再現手順
 
 ```saba
-# smallest .saba file that reproduces it / 再現する最小の .saba
-# never paste a real bot token / 実際のトークンは貼らない
+# 📌 再現する最小の .saba / smallest .saba file that reproduces it
+# ⚠️ 実際のトークンは貼らない / never paste a real bot token
 ```
 
 ## 💡 Expected behavior / 期待する挙動
 
 ## 🖥️ Environment / 環境
 
-- Version (`saba --version`):
-- OS:
+| Item / 項目 | Value / 値 |
+| --- | --- |
+| Version (`saba --version`) | |
+| Runtime / 実行系 (`Go` / `Rust` / `Python`) | |
+| OS | |
