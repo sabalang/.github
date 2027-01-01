@@ -1,30 +1,26 @@
 # 🌈 Code of Conduct
 
-[English](CODE_OF_CONDUCT.en.md) | [日本語](CODE_OF_CONDUCT.md)
+[日本語](CODE_OF_CONDUCT.md) | [English](CODE_OF_CONDUCT.en.md)
 
-## 📌 Our pledge
+## 📌 Our Pledge
 
-We want SabaLang to be a friendly place to build Discord bots.
-Everyone taking part in the sabalang organization's repositories
-(issues, pull requests, discussions) is expected to be
-respectful and constructive.
+We want SabaLang to be a friendly place to build Discord bots. Everyone taking part in the `sabalang` organization's repositories (issues, pull requests, discussions) is expected to be respectful and constructive.
 
-## ✅ Expected behavior
+## ✅ Expected & Unacceptable Behavior
 
-- Be kind and patient, especially with beginners.
-- Critique code and ideas, not people.
-- Accept feedback gracefully and explain your reasoning.
+| Category | Examples |
+| --- | --- |
+| ✅ Expected | Be kind and patient, especially with beginners |
+| ✅ Expected | Critique code and ideas, not people |
+| ✅ Expected | Accept feedback gracefully and explain your reasoning |
+| 🚫 Unacceptable | Harassment, insults, or discriminatory language |
+| 🚫 Unacceptable | Publishing others' private information, including bot tokens |
+| 🚫 Unacceptable | Spam or deliberate disruption |
 
-## 🚫 Unacceptable behavior
+## 📬 Reporting & Enforcement
 
-- Harassment, insults, or discriminatory language.
-- Publishing others' private information, including bot tokens.
-- Spam or deliberate disruption.
-
-## 📬 Reporting
-
-Report problems through a GitHub issue in the repository
-concerned, or privately via the repository's **Security** tab →
-**Report a vulnerability** if the matter is sensitive.
-Maintainers may edit, hide, or remove content and may restrict
-participation for repeated violations.
+| Situation | Channel / Action |
+| --- | --- |
+| General concerns | Open a GitHub issue in the repository concerned |
+| Sensitive matters / private data | Follow [SECURITY.en.md](SECURITY.en.md) and report privately via `sabalang/sabalang` (**Security** tab → **Report a vulnerability**) |
+| Enforcement | Maintainers may edit, hide, or remove content and may restrict participation for repeated violations |
