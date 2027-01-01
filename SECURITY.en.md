@@ -25,7 +25,7 @@ If the form is unavailable, open an issue that only asks for a private contact r
 
 | Item | Details |
 | --- | --- |
-| Supported versions | Latest published releases only (core `v0.38.0` / VS Code extension `v0.3.2`) |
+| Supported versions | Latest published releases only (core `v0.39.2` / VS Code extension `v0.3.4`) |
 | In-scope reports | Bypassing safe defaults below, leaking tokens or secrets via logs/errors, crashing the runtime with crafted input, bypassing VS Code Restricted Mode protections |
 | Safe defaults | Tokens read only from env vars, mentions disabled by default, permission declarations required for dangerous operations, explicit outbound HTTP host allowlist |
 | Helpful details | Affected repository and version (`saba --version`, etc.), runtime (Go / Rust / Python), minimal `.saba` reproducer with dummy IDs and tokens |
